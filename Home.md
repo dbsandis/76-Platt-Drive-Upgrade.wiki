@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Excellent — since you're choosing <strong>Option A: Fully renovate the double-wide into a stick-built style home with no loan</strong>, the key is to treat this as a <strong>structural conversion project</strong>, not just a cosmetic rehab. The more you convert it to residential construction standards, the more it will <em>feel</em> and <em>function</em> like a site-built home — even though it will always be legally classified as a manufactured home.</p>
+<!--StartFragment--><html><head></head><body><p><strong>Option A: Fully renovate the double-wide into a stick-built style home with no loan</strong>, the key is to treat this as a <strong>structural conversion project</strong>, not just a cosmetic rehab. The more you convert it to residential construction standards, the more it will <em>feel</em> and <em>function</em> like a site-built home — even though it will always be legally classified as a manufactured home.</p>
 <p>Below is a <strong>phase-by-phase plan</strong> with structural priorities, cost ranges, sequence, and materials.</p>
 <hr>
 <h2>✅ <strong>Overall Strategy</strong></h2>
