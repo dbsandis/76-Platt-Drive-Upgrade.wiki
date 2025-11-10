@@ -47,3 +47,15 @@ Use a simple budget range **$16–$24 each** (regional lumber yards vary).
 * Targeted **sistering** only where loads concentrate (kitchen, under partitions).
 
 If you’d like, I can update your **BOM CSV** for the 12" o.c. plan (48 joists, hanger counts, blocking, fasteners) so you can take it straight to the yard.
+Done! I generated the updated BOM and a simple visualization for moving from 24" o.c. to 12" o.c.:
+
+* **CSV – BOM (12" o.c. upgrade)**: 48 new 2×10×12' joists, hanger counts, blocking lumber, and fasteners.
+  [[Download BOM CSV](sandbox:/mnt/data/BOM_12in_OC_upgrade.csv)](sandbox:/mnt/data/BOM_12in_OC_upgrade.csv)
+
+* **PNG – Joist layout line art**: solid lines = existing joists (24" o.c.), dashed = added joists (now 12" o.c.).
+  [[Download diagram](sandbox:/mnt/data/joist_layout_24_to_12_lineart.png)](sandbox:/mnt/data/joist_layout_24_to_12_lineart.png)
+
+If you want, I can also:
+
+* Append these to your **Foundation Upgrade PDF**, or
+* Swap in **exact hanger models** once you confirm whether the joist ends sit on **wood beams** (use top-flange or face-mount hangers) or **steel** (ledger angle or top-flange steel hangers).
