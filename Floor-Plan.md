@@ -1,73 +1,49 @@
-Awesome—thanks for the floor plan. I put together a **conceptual foundation upgrade + joist-reinforcement plan** tailored to a **24' × 48'** double-wide, keeping your existing footprint and adding capacity for a heavier pitched roof and full 2×4 interior walls with ¾" drywall.
+Go **12" o.c.** — not sistered 24".
+Here’s why and what it takes.
 
-* **Plan diagram (PNG):** [[Download the diagram](sandbox:/mnt/data/foundation_and_joist_plan_24x48.png)](sandbox:/mnt/data/foundation_and_joist_plan_24x48.png)
-* **Bill of Materials (CSV):** [[Download the BOM](sandbox:/mnt/data/foundation_BOM_24x48.csv)](sandbox:/mnt/data/foundation_BOM_24x48.csv)
+# What’s stiffer?
 
-(Used your uploaded plan for sizing/context. )
+* **Add infill joists to go from 24" → 12" o.c.**
 
-# What’s in the diagram
+  * Cuts the **unsupported subfloor span in half**, so between-joist deflection drops by ~**16×** (span⁴ effect).
+  * Also **halves load per joist**, so each joist bends less.
+* **Sister at 24" o.c.**
 
-* **Three longitudinal beams**: existing outers + a **new center (marriage-line) beam**.
-* **Piers @ 6 ft on-center**, starting ~2 ft in from ends.
-* **Footings per pier: 24"×24"×12"** with a #4 rebar grid.
-* **CMU piers (grouted)** with beam saddles/straps.
-* **Joist sistering detail**: side view notes for **2×10 (preferred) or 2×8** sisters with adhesive + staggered 3" structural screws @ 8" o.c.
+  * Roughly **doubles** a joist’s stiffness (EI), so joist deflection drops ~**2×** but the **subfloor span is unchanged**. You’ll still feel more “spring” and more risk of squeaks.
 
-# Joist sistering—how to do it (field steps)
+**Bottom line:** For a rock-solid feel under **¾" T&G subfloor + laminate**, 12" o.c. wins.
 
-1. **Assess spans**: most double-wides span ~12' from exterior wall to marriage line; with a heavier roof + drywall, bump stiffness.
-2. **Select members**:
+# How many joists to add for 12" o.c. (24' × 48')
 
-   * Preferred: **2×10 SYP No.2**, continuous from bearing to bearing (or full-length where possible).
-   * Minimum: **2×8 SYP No.2** if headroom/obstructions constrain depth.
-3. **Prep**: jack/shore sagging runs to straight; snap lines.
-4. **Laminate**: bead **construction adhesive** along the existing joist; clamp sister tight.
-5. **Fasten**: **3" structural screws**, **staggered** top/bottom flanges ~8" o.c. (closer near mid-span: 6" o.c.).
-6. **Bearing**: ensure the sister bears on supports or add **ledger angles/blocking** at beams so the sister carries load, not just the fasteners.
-7. **Bridging/blocking**: solid block rows every ~4' to kill bounce and distribute loads.
+Assuming joists run the **48' direction** and span **12'** from exterior wall to marriage line (two halves):
 
-# Foundation upgrade—key specs (conceptual)
+* Existing at **24" o.c.**
 
-* **Footings**: 24"×24"×12" (adjust per soil report/inspector).
+  * **Per half:** positions every 2 ft along 48 ft → **25 joists**
+  * **Both halves:** **50 joists total**
+* Target **12" o.c.** (add one between each existing bay)
 
-  * Assumed soil bearing: **2,000 psf** typical for Piedmont clay.
-  * Each footing ~**4 cu ft** (0.148 yd³).
-* **Piers**: 8×16 CMU, **fully grouted**, typical **3 courses** to height (adjust to level).
-* **Rebar**: #4 grid (≈3 bars each way, 1 layer near bottom cover), tie with wire.
-* **Center beam options**:
+  * **Per half:** 49 total needed → need **24 new**
+  * **Both halves:** **48 new joists** (you don’t remove the existing; you infill)
 
-  * **Steel W8×18** continuous (preferred for low profile).
-  * **OR** built-up **3-ply 2×12** with through-bolts @ 32" o.c. + construction adhesive, bearing at each pier.
-* **Pier spacing**: **6' on-center** along each beam (field-adjust to align under load lines).
-* **Straps/saddles**: hot-dip galvanized; integrate with existing tie-downs and add new where required.
-* **Crawlspace**: 10-mil vapor barrier, taped seams, upturned at perimeter.
+# Cost (2×10×12' No.2 SYP)
 
-# Quantities (from the BOM)
+Use a simple budget range **$16–$24 each** (regional lumber yards vary).
 
-* **Piers/footings**: 3 beams × 8–9 pier locations each ≈ **27 piers** (at 6' o.c., inset from ends).
-* **Concrete (footings)**: ~**4.0 yd³** total (27 × 0.148 yd³).
-* **CMU blocks**: ~**324** (est., 3 courses; adjust in field).
-* **Grout**: ~**12.0 yd³** (est. fills—overshoots to be conservative; you can cut this down if using partially grouted cells per engineer).
-* **Rebar**: ~**130–140 ft** of #4 (grid bars + waste; see CSV).
-* **Center beam**: ~**50.4 LF** steel W8×18 **or** ~**150 LF** of 2×12 for a 3-ply built-up beam.
+* **48 pieces × $16–$24 = $768–$1,152** for joists
+* Add hardware: **joist hangers** at both ends (about **96 hangers**) + nails/screws
 
-# Notes & options
+  * Budget **$150–$300** for hangers & fasteners
+* Adhesive & screws for subfloor: **$60–$120**
 
-* If you plan **solar roof loads** (panel dead load + wind uplift), the **center beam + 2×10 sisters** are the safer baseline.
-* If you want a **perimeter curtain wall** for insulation/rodent control, add a shallow **continuous footing** around the exterior and vented CMU—this is optional and mostly for enclosure.
-* Keep **existing hurricane anchors**, but expect your inspector to require **additional anchors** and proper **beam saddles** at the new piers.
+**Estimate to go 12" o.c.:** roughly **$1,000–$1,600** in materials.
 
-# Permitting & safety (important)
+# Install notes (quick)
 
-* Treat this as a **structural alteration**; pull a permit in Kershaw County so you can pass resale inspections.
-* Final sizes/spacing should be **verified by a local engineer** (fast turnaround) since roof pitch and finishes change loads.
-* Utilities: maintain required **clearances** for well/septic; if you trench for any new footings near lines, call 811 and verify locations.
+* Use **2×10 No.2 SYP** infill joists, crown up, aligned flush to existing.
+* Seat with **joist hangers** at both beams; nail per hanger schedule.
+* Add **solid blocking** rows every ~4 ft (staggered).
+* Install **23/32" T&G** subfloor **glued + screwed** (edges 6", field 8").
+* Targeted **sistering** only where loads concentrate (kitchen, under partitions).
 
----
-
-Want me to:
-
-* Export the diagram as a **PDF** with printable dimensions, and
-* Expand the **BOM** with brand-name SKUs (Simpson Strong-Tie saddles/straps, specific block types), plus a **12-step work sequence** and **inspection checklist**?
-
-If yes, say “**PDF + SKUs + Checklist**,” and I’ll generate it next.
+If you’d like, I can update your **BOM CSV** for the 12" o.c. plan (48 joists, hanger counts, blocking, fasteners) so you can take it straight to the yard.
